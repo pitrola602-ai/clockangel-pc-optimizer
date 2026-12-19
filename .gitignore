@@ -1,0 +1,19 @@
+﻿# artefatos de patch / sessÃ£o (nÃ£o fazem parte do app)
+_*.js
+_*.ps1
+_*.cjs
+_tmp_*
+*.log
+
+# lixo do Windows
+Thumbs.db
+Desktop.ini
+
+# backups locais
+*.bak
+*.old
+
+# pastas locais nao publicadas
+Optimize_Free/
+dev-tools/
+
